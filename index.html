@@ -4,13 +4,133 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project1Portofolio</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background: linear-gradient(145deg, rgb(139, 139, 98), beige);
+            color: #333;
+            line-height: 1.5;
+            min-height: 100vh;
+        }
+
+        .navbar{
+            padding: 15px 45px;
+            border-bottom: 2px solid #2563EB;
+            background-color: #06299b;
+            overflow: auto;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar .logo{
+           float: left;
+           font-size: 24px;
+           text-decoration: none;
+           letter-spacing: 2px;
+           font-weight: bold;
+           background: linear-gradient(to right, rgba(82, 179, 224, 0.863), rgb(223, 166, 223), rgb(174, 231, 227));
+            background-clip: text;
+            color:transparent;
+        }
+
+        .navbar .navbar-menu{
+           float: right;
+           list-style: none;
+           margin-top: 5px;
+        }
+
+        .navbar .navbar-menu li{
+            margin-left: 25px;
+            display: inline-block;
+        }
+
+        .navbar .navbar-menu li a{
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            position: relative;
+            text-transform: uppercase;
+            font-size: 10px;
+        }
+
+        .navbar .navbar-menu li a:hover{
+            color: #EFF6FF;
+            background-color: #1E40AF;
+            border-radius: 5px;
+        }
+
+        main{
+            width: 95%;
+            margin: 28px auto;
+            max-width: 1200px;
+        }
+
+        main .bio{
+            background-color: #EFF6FF;
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 50px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+        }
+
+        main .bio h2{
+            font-size: 40px;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, rgb(1, 102, 184), rgb(155, 49, 255), rgb(0, 140, 255));
+            background-clip: text;
+            color:transparent;
+        }
+
+        main .bio p{
+            font-size: 16px;
+        }
+
+        main .about{
+            background-color: #EFF6FF;
+            margin-top: 50px;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 50px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+        }
+
+        </style>
 </head>
 <body>
     <nav class="navbar">
-        <ul>
-            <li><a href="#">Home</a></li>
+        <a href="#" class="logo">MYBIO</a>
+        <ul class="navbar-menu">
+            <li><a href="#">Home</a></li>  
             <li><a href="#">About</a></li>
+            <li><a href="#">skill</a></li> 
+            <li><a href="#">Project</a></li>
             <li><a href="#">Contact</a></li>
+          
         </ul> 
+    </nav>
+
+    <main>
+        <section class="bio">
+            <h2>Welcome to My Portofolio</h2>
+            <p>Halo, saya Fadhilah. Mahasiswa Teknik Informatika. Mari berkenalan dengan saya.</p>
+        </section>
+
+        <section class="about">
+            <h2>About Me</h2>
+            <p>Saya adalah seorang mahasiswa Teknik Informatika yang memiliki minat dalam pengembangan perangkat lunak dan teknologi. Saya senang belajar hal-hal baru dan selalu berusaha untuk meningkatkan keterampilan saya.</p>
+        </section>
+    </main>
 </body>
 </html>

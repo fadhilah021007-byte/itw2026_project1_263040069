@@ -15,16 +15,18 @@
 
         body{
             font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-            background: linear-gradient(145deg, rgb(139, 139, 98), beige);
+            background-color: #171923;
             color: #333;
             line-height: 1.5;
             min-height: 100vh;
+            height: 1000px;
+            
         }
 
         .navbar{
             padding: 15px 45px;
             border-bottom: 2px solid #2563EB;
-            background-color: #06299b;
+            background-color: #0d37c4;
             overflow: auto;
             position: sticky;
             top: 0;
@@ -64,7 +66,7 @@
 
         .navbar .navbar-menu li a:hover{
             color: #EFF6FF;
-            background-color: #1E40AF;
+            background-color: #30afb3;
             border-radius: 5px;
         }
 
@@ -72,20 +74,25 @@
             width: 95%;
             margin: 28px auto;
             max-width: 1200px;
+            margin-bottom: 50px;
         }
 
         main .bio{
-            background-color: #EFF6FF;
-            margin-top: 50px;
-            padding: 20px;
-            border-radius: 10px;
-            margin-bottom: 50px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-
+        
+          text-align: center;
         }
 
+        main .bio img{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-right: 20px;
+    margin-bottom: 5px;
+    float: center;
+}
+
         main .bio h2{
-            font-size: 40px;
+            font-size: 35px;
             margin-bottom: 10px;
             background: linear-gradient(to right, rgb(1, 102, 184), rgb(155, 49, 255), rgb(0, 140, 255));
             background-clip: text;
@@ -94,15 +101,17 @@
 
         main .bio p{
             font-size: 16px;
+            color:#fff
         }
 
         main .about{
-            background-color: #EFF6FF;
+            background-color: #262f58;
             margin-top: 50px;
             padding: 20px;
             border-radius: 10px;
             margin-bottom: 50px;
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            color:#F8FAFC;
 
         }
 
@@ -123,13 +132,19 @@
 
     <main>
         <section class="bio">
-            <h2>Welcome to My Portofolio</h2>
+            <img src="c:\Users\Fadhilah\Downloads\Mobile Devices\7851.jpg" alt="Profile Image">
+            <h2>Welcome to My Profile</h2>
             <p>Halo, saya Fadhilah. Mahasiswa Teknik Informatika. Mari berkenalan dengan saya.</p>
         </section>
-
+<br>
+<hr>
         <section class="about">
             <h2>About Me</h2>
-            <p>Saya adalah seorang mahasiswa Teknik Informatika yang memiliki minat dalam pengembangan perangkat lunak dan teknologi. Saya senang belajar hal-hal baru dan selalu berusaha untuk meningkatkan keterampilan saya.</p>
+            <p>Halo, nama saya Fadhilah Fitrah Raya. Saya seorang mahasiswa Informatika yang memiliki ketertarikan pada dunia teknologi dan pengembangan website. Saat ini, saya sedang mempelajari dasar-dasar HTML dan CSS untuk membangun kemampuan dalam membuat website yang menarik, responsif, dan mudah digunakan.
+
+            Saya senang mempelajari hal-hal baru, mencoba berbagai ide, serta mengembangkan             kemampuan melalui proses belajar dan latihan. Saya percaya bahwa setiap proyek          merupakan kesempatan untuk meningkatkan kreativitas, pengetahuan, dan           keterampilan saya.
+
+            Ke depannya, saya ingin terus berkembang menjadi seorang Web Developer yang             mampu menciptakan website yang bermanfaat, inovatif, dan memberikan pengalaman          terbaik bagi penggunanya.. </p>
         </section>
     </main>
 </body>

@@ -16,7 +16,7 @@
         body{
             font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
             background-color: #171923;
-            color: #333;
+            color: #fdf5f5;
             line-height: 1.5;
             min-height: 100vh;
             scroll-behavior: smooth;
@@ -96,6 +96,8 @@
         main .bio{
         margin: 100px auto;
           text-align: left;
+          height: 250px;
+          align-items: center;
         }
 
         main .bio img{
@@ -105,6 +107,7 @@
             margin-bottom: 5px;
             float: right;
             border-radius: 50%;
+            margin-top: 50px;
         }
 
         
@@ -122,7 +125,7 @@
         }
         
         main .about{
-            background-color: #262f58;
+            background-color: #303546;
             margin-top: 50px;
             padding: 20px;
             border-radius: 10px;
@@ -169,10 +172,15 @@
         }
         
         main .projects {
-            background-color: #171923;
             color: #F8FAFC;
             padding: 80px;
             margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            text-align: center;
+            height: auto;
+            width: 100%;
         }
 
         main .projects h2 {
@@ -180,7 +188,7 @@
             text-align: center;
         }
         
-        main .project-container {
+        main .projects .project-container {
             display:grid;
             gap: 10px;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -188,7 +196,7 @@
 
         }
         
-        main .project-card {
+        main .projects .project-card {
             background-color: #303546;
             padding: 20px;
             border-radius: 12px;
@@ -205,21 +213,44 @@
             
         }
         
-        main .project-card img {
+        main .projects .project-card img {
             width: 200px;
             border-radius: 8px;
         }
 
-        main .project-card h4 {
+        main .projects .project-card h4 {
             font-size: 20px;
             margin-top: 15px;
         }
 
-        main .project-card p {
+        main .projects .project-card p {
             color: #D1D5DB;
             line-height: 1.7;
             margin-top: 10px;
             font-size: 14px;
+        }
+
+        main .contact {
+            background-color: #303546;
+            color: #F8FAFC;
+            padding: 50px;
+            width: 350px;
+            height: 340px;
+            border-radius: 10px;
+            margin: 0 auto;
+            align-items: center;
+             box-shadow: 4px 4px 4px rgb(138, 103, 163);
+        }
+        main .contact h2 {
+            font-size: 32px;
+            text-align: center;
+        }
+
+        main .contact form {
+            display: flex;
+            flex-direction: column;
+            align-items: left;
+            width: 240px;
         }
 
     </style>
@@ -313,9 +344,17 @@
 
         <section class="contact" id="contact">
             <h2>Contact Me</h2>
-            <p>If you would like to get in touch, please feel free to reach out via email or connect with me on social media.</p>
-            <ul>
-                <li>Email:
+            <form action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required autocomplete="off">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required autocomplete="off">
+                <label for="no.HP">No. HP:</label>
+                <input type="tel" id="no.HP" name="no.HP" required autocomplete="off">
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
     </main>
 </body>
 </html>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi Fadhilah sebagai burung hantu</title>
+  <desc id="description">Burung hantu memakai kacamata dan hoodie biru, memegang laptop, dengan latar warna gelap biru dan ungu.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171923"/>
+      <stop offset="0.55" stop-color="#303546"/>
+      <stop offset="1" stop-color="#0b2fa7"/>
+    </linearGradient>
+    <linearGradient id="glasses" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#52b3e0"/>
+      <stop offset="1" stop-color="#ae7fe8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" rx="160" fill="url(#background)"/>
+  <circle cx="650" cy="150" r="75" fill="#2563eb" opacity=".18"/>
+  <circle cx="120" cy="650" r="110" fill="#9b31ff" opacity=".12"/>
+
+  <path d="M220 670c10-150 76-220 180-220s170 70 180 220z" fill="#2563eb"/>
+  <path d="M290 560c25 75 195 75 220 0l38 110H252z" fill="#1e3a8a"/>
+
+  <path d="M290 255l-75-70 50 145zm220 0l75-70-50 145z" fill="#8b96a8"/>
+  <ellipse cx="400" cy="380" rx="190" ry="210" fill="#aeb7c6"/>
+  <ellipse cx="400" cy="390" rx="145" ry="155" fill="#d9dee8"/>
+
+  <ellipse cx="334" cy="350" rx="72" ry="82" fill="#f4f7ff"/>
+  <ellipse cx="466" cy="350" rx="72" ry="82" fill="#f4f7ff"/>
+  <circle cx="345" cy="365" r="28" fill="#171923"/>
+  <circle cx="455" cy="365" r="28" fill="#171923"/>
+  <circle cx="355" cy="355" r="8" fill="#ffffff"/>
+  <circle cx="465" cy="355" r="8" fill="#ffffff"/>
+
+  <rect x="270" y="285" width="130" height="150" rx="55" fill="none" stroke="url(#glasses)" stroke-width="18"/>
+  <rect x="400" y="285" width="130" height="150" rx="55" fill="none" stroke="url(#glasses)" stroke-width="18"/>
+  <path d="M400 330v36M270 330l-35-18M530 330l35-18" fill="none" stroke="#52b3e0" stroke-width="14" stroke-linecap="round"/>
+
+  <path d="M400 405l-38 35 38 28 38-28z" fill="#e5a85a"/>
+  <path d="M330 490c45 30 95 30 140 0" fill="none" stroke="#697386" stroke-width="12" stroke-linecap="round"/>
+
+  <rect x="255" y="600" width="290" height="135" rx="18" fill="#171923" stroke="#52b3e0" stroke-width="10"/>
+  <rect x="290" y="630" width="220" height="72" rx="8" fill="#303546"/>
+  <text x="400" y="678" text-anchor="middle" fill="#eff6ff" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="5">FADHILAH</text>
+
+  <path d="M400 175l18 36 40 6-29 28 7 40-36-19-36 19 7-40-29-28 40-6z" fill="#d6a9ff" opacity=".9"/>
+</svg>

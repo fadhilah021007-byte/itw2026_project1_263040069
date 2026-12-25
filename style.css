@@ -100,8 +100,9 @@
    main .bio img{
        width: 500px;
        height: 500px;
-       border-radius: 20px;
+       border-radius: 100px;
        flex-shrink: 0;
+       box-shadow: 4px 4px 4px rgb(138, 103, 163);
    }
 
    main .bio-content {

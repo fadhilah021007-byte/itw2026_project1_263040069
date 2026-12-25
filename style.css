@@ -94,6 +94,7 @@
    flex-direction: row-reverse;
    align-items: center;
    gap: 40px;
+   padding: 20px;
    }
 
    main .bio img{
